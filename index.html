@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Людмила Буторина — йога в Москве и онлайн</title>
+<meta name="description" content="Йога для комфортного проживания телом своего жизненного опыта. Индивидуальные занятия, группы, йога для компаний. Москва и онлайн.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300&text=%E5%8A%9B%E6%9F%94%E5%B9%B3%E8%A1%A1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Палитра по словам Людмилы: тёплый серый «камень», белый, приглушённый зелёный */
+    --bg:#FBFAF7;        /* светлый, лёгкий белый */
+    --bg-2:#F1F2EE;      /* светлый камень */
+    --stone:#DDDED7;     /* камень */
+    --stone-d:#AEB1A9;   /* камень темнее */
+    --ink:#2B2E2B;       /* текст, не чисто-чёрный */
+    --ink-2:#5A5E58;     /* второй текст */
+    --sage:#6FC59A;      /* свежий мятный зелёный */
+    --sage-d:#1F7F52;    /* свежий зелёный для кнопок и ссылок (читается на белом) */
+    --line:#E0E1DA;
+    --serif:"Forum","Times New Roman",serif;
+    --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--sage-d);text-underline-offset:3px}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--sage-d);outline-offset:3px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:.005em}
+  h2{font-size:clamp(2rem,4vw,3rem)}
+  .eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2);margin:0 0 18px}
+  section{padding:104px 0}
+  .lead{font-size:1.12rem;color:var(--ink-2);max-width:34em}
+
+  /* Шапка: бренд, 4 пункта, одна кнопка */
+  header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
+  .brand{font-family:var(--serif);font-size:1.45rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+  nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+  nav a{color:var(--ink);text-decoration:none;font-size:.95rem}
+  nav a:hover{color:var(--sage-d)}
+  .btn{display:inline-block;background:var(--sage-d);color:#fff;text-decoration:none;border:0;border-radius:2px;padding:14px 26px;font:500 .95rem var(--sans);letter-spacing:.02em;cursor:pointer}
+  .btn:hover{background:#186843}
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--stone-d)}
+  .btn.ghost:hover{background:var(--bg-2)}
+  .btn.small{padding:10px 18px;font-size:.88rem}
+
+  /* Первый экран */
+  .hero{padding:72px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.7rem);font-weight:400}
+  .hero h1 em{font-style:normal;color:var(--sage-d)}
+  .hero .lead{margin:28px 0 36px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .visual{justify-self:center;display:flex;align-items:center;gap:22px}
+  .stones{width:min(100%,320px);height:auto;overflow:visible}
+  .kanji{display:flex;flex-direction:column;gap:20px}
+  .kanji div{text-align:center;line-height:1}
+  .kanji b{display:block;font:300 2.3rem/1 "Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;color:var(--sage-d);opacity:.9}
+  .kanji small{display:block;margin-top:6px;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+  /* Как проходят занятия */
+  .how{background:var(--bg-2)}
+  .how-head{max-width:640px;margin-bottom:56px}
+  .principles{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+  .principle{border-top:1px solid var(--stone-d);padding-top:22px}
+  .principle .n{font-family:var(--serif);font-size:1.6rem;color:var(--sage-d);display:block;margin-bottom:10px}
+  .principle h3{font-size:1.5rem;margin-bottom:12px}
+  .principle p{margin:0;color:var(--ink-2);font-size:.98rem}
+
+  /* Обо мне */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:stretch}
+  .about p{margin:0 0 20px;max-width:36em}
+  .about .quote{font-family:var(--serif);font-style:normal;font-size:1.6rem;line-height:1.3;color:var(--sage-d);margin:28px 0}
+  figure{margin:0}
+  figure img{width:100%;border-radius:2px;display:block}
+  figcaption{font-size:.85rem;color:var(--ink-2);margin-top:10px}
+  .edu{margin-top:40px;border-top:1px solid var(--line)}
+  .edu div{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+  .edu dt{color:var(--sage-d);font-weight:500}
+  .edu dd{margin:0;color:var(--ink-2)}
+  dl.edu{margin-block:40px 0}
+
+  /* Форматы */
+  .formats{background:var(--bg-2)}
+  .format-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--stone-d);margin-top:48px;border:1px solid var(--stone-d)}
+  .format{background:var(--bg);padding:36px 34px;display:flex;flex-direction:column}
+  .format h3{font-size:1.7rem;margin-bottom:6px}
+  .tag{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d);margin:0 0 16px}
+  .format p{margin:0 0 10px;color:var(--ink-2);font-size:.98rem}
+  .price{color:var(--ink)!important;font-weight:500}
+  .format .format-cta{margin-top:auto;align-self:flex-start}
+  .format .format-foot{margin-top:auto;display:flex;flex-direction:column;gap:14px}
+  .format .mini{align-self:flex-start;font-size:.92rem;font-weight:500;color:var(--sage-d);text-decoration:none;border-bottom:1px solid var(--stone-d)}
+  .format .mini:hover{border-bottom-color:var(--sage-d)}
+  .note{margin-top:22px;color:var(--ink-2);font-size:.95rem}
+
+  /* Для компаний */
+  .corp-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .corp .lead{margin:22px 0 30px}
+  .corp-list{list-style:none;margin:0;padding:0}
+  .corp-list li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  .corp-list li:first-child{border-top:1px solid var(--line)}
+  .corp-list strong{color:var(--ink);font-weight:500}
+
+  /* Контакты */
+  .contact{background:var(--bg-2)}
+  .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+  .contact ul{list-style:none;margin:28px 0 0;padding:0}
+  .contact li{padding:12px 0;border-bottom:1px solid var(--stone)}
+  .contact li span{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+  form{display:grid;gap:16px}
+  form .btn{justify-self:start;width:auto}
+  label{font-size:.88rem;color:var(--ink-2);display:grid;gap:6px}
+  input,select{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--stone-d);border-radius:2px;padding:13px 14px}
+  .hint{font-size:.85rem;color:var(--ink-2);margin:0}
+  #thanks{display:none;padding:14px 16px;background:var(--bg);border-left:3px solid var(--sage);color:var(--ink-2);font-size:.95rem}
+
+  footer{padding:34px 0;color:var(--ink-2);font-size:.88rem;border-top:1px solid var(--line)}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    section{padding:72px 0}
+    .hero-grid,.about-grid,.corp-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .principles{grid-template-columns:1fr 1fr}
+    .format-grid{grid-template-columns:1fr}
+    .visual{order:-1}
+    .stones{width:230px}
+    .stack{grid-template-rows:none;height:auto}
+    .stack .sq{aspect-ratio:1/1}
+    .stack .mentor{aspect-ratio:16/10}
+  }
+  @media (max-width:640px){
+    .bar{flex-wrap:wrap;padding:12px 0;gap:10px}
+    nav{order:3;width:100%;overflow-x:auto}
+    nav ul{gap:22px}
+    .principles{grid-template-columns:1fr}
+    .edu div{grid-template-columns:56px 1fr}
+  }
+
+  /* Фото камней вместо рисунка */
+  .visual.photo{gap:20px;align-items:center}
+  .visual.photo .shot{width:min(46vw,310px);aspect-ratio:3/4;overflow:hidden;background:var(--bg-2)}
+  .visual.photo .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  @media (max-width:900px){.visual.photo .shot{width:min(60vw,250px)}}
+
+  /* Реальные фото Людмилы, тонированы в тон сайта */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .two img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;display:block}
+  .how .two{margin-top:56px}
+  .stack{display:grid;grid-template-rows:1fr 1.15fr;gap:18px}
+  .stack figure{margin:0;min-height:0;display:flex;flex-direction:column}
+  .stack img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;display:block;border-radius:2px}
+  .stack figcaption{flex:none;padding:12px 2px 0;margin:0}
+  .corp-photo{margin:0 0 26px}
+  .corp-photo img{aspect-ratio:3/2;object-fit:cover}
+  @media (max-width:640px){.two{grid-template-columns:1fr}}
+  /* Выездные: йога-ретрит на Мальдивах */
+  .retreat{scroll-margin-top:88px;background:var(--bg-2)}
+  .retreat-card{background:var(--bg);border-top:3px solid var(--sage-d);border-radius:4px;padding:44px 44px 36px;box-shadow:0 1px 0 var(--line)}
+  .retreat-video{display:block;width:100%;aspect-ratio:848/464;object-fit:cover;border-radius:4px;margin-bottom:32px;background:var(--ink)}
+  .retreat-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+  .retreat-card h2{font-size:clamp(1.85rem,3vw,2.4rem)}
+  .retreat-price{margin:26px 0;padding:18px 20px;border-left:3px solid var(--sage);background:var(--bg-2)}
+  .retreat-price .cap{margin:0 0 10px;color:var(--ink-2);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+  .retreat-price .line{margin:0 0 8px;color:var(--ink-2);font-size:1rem}
+  .retreat-price .line strong{font-size:1.35rem;font-weight:600;color:var(--sage-d)}
+  .retreat-price .hint{margin:10px 0 0;font-size:.88rem}
+  .retreat-side h3{font-size:1.3rem;margin:20px 0 12px}
+  .retreat-block>h3:first-child{margin-top:0}
+  .retreat-side ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .retreat-side ul li{position:relative;padding-left:20px;color:var(--ink-2);font-size:.97rem}
+  .retreat-side ul li::before{content:"";position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--sage)}
+  .retreat-side ol{margin:0;padding-left:1.35em;display:grid;gap:9px}
+  .retreat-side ol li{color:var(--ink-2);font-size:.97rem}
+  .retreat-side ol li::marker{color:var(--sage-d);font-weight:600}
+  .retreat-side .retreat-block+.retreat-block{margin-top:26px}
+  .retreat-note{margin:28px 0 0;padding-top:22px;border-top:1px solid var(--line);color:var(--ink-2);font-size:.95rem;line-height:1.75}
+  .retreat-note strong{color:var(--ink);font-weight:500}
+  .retreat-note .sig{font-family:var(--serif);font-size:1.2rem;color:var(--ink);letter-spacing:.02em}
+  @media (max-width:900px){.retreat-grid{grid-template-columns:1fr;gap:40px}.retreat-card{padding:36px 26px}}
+  @media (max-width:640px){.retreat-card{padding:28px 20px}.retreat-price .line strong{font-size:1.2rem}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Людмила Буторина</a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#formats">Форматы</a></li>
+        <li><a href="#corp">Корпоративным</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться на пробное</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Первый экран: главное обещание -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Йога · Москва и онлайн</p>
+        <h1>Почувствовать своё тело. <em>Дать ему раскрыться.</em></h1>
+        <p class="lead">Йога для комфортного проживания телом своего жизненного опыта. Я помогаю телу раскрываться комфортно, а вам — чувствовать его и реализовывать свой потенциал.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться на пробное</a>
+          <a class="btn ghost" href="#how">Как проходят занятия</a>
+        </div>
+      </div>
+      <!-- Три камня и круг-энсо, рядом иероглифы: сила, гибкость, баланс.
+           Это иллюстрация; на это место можно поставить фото Людмилы или фото камней -->
+      <div class="visual photo">
+        <div class="shot"><img src="img/stones.jpg" alt="Камни, сложенные друг на друге" style="object-position:center 55%"></div>
+        <div class="kanji" aria-label="Сила, гибкость, баланс">
+          <div><b lang="ja">力</b><small>сила</small></div>
+          <div><b lang="ja">柔</b><small>гибкость</small></div>
+          <div><b lang="ja">平衡</b><small>баланс</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Как проходят занятия: то, что люди говорят о её работе, но своими словами и без дат/имён -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="how-head">
+        <p class="eyebrow">Как я работаю</p>
+        <h2>Занятие, в котором вас видят</h2>
+      </div>
+      <div class="principles">
+        <div class="principle"><span class="n">01</span><h3>Под ваше тело</h3><p>Программа подстраивается под вас, а не наоборот. Я смотрю, что нужно именно вашему телу сегодня, и объясняю, зачем мы делаем то, что делаем.</p></div>
+        <div class="principle"><span class="n">02</span><h3>Рядом на всём занятии</h3><p>Я веду вас от начала до конца: слежу за техникой, подсказываю, помогаю найти ощущение в теле, а не просто принять форму.</p></div>
+        <div class="principle"><span class="n">03</span><h3>Безопасно и осознанно</h3><p>Ориентир — не внешняя правильность позы, а ощущение. Нагрузка подбирается так, чтобы было комфортно и при этом интересно.</p></div>
+        <div class="principle"><span class="n">04</span><h3>С любого уровня</h3><p>Не нужна гибкость и подготовка. Я работаю и с теми, кто только пришёл, и с теми, кто давно пробует разные направления.</p></div>
+      </div>
+      <div class="two">
+        <figure><img src="img/foto_17.jpg" alt="Людмила помогает ученице в практике" loading="lazy"></figure>
+        <figure><img src="img/foto_15.jpg" alt="Парная практика" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Обо мне -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">Обо мне</p>
+        <h2>Не про идеальную асану, а про ощущение тела</h2>
+        <p style="margin-top:28px">К йоге меня тянуло с детства: я любила стоять на голове перед телевизором. Взрослой я долго считала, что лучший путь для тела — зал, пока травма не заставила искать другое.</p>
+        <p>Первое занятие йоги в Москве показало мне, что сильное тело не равно функциональному: многое мне не давалось. После занятия преподаватель сказал:</p>
+        <p class="quote">«Ты только не бросай».</p>
+        <p>Я не бросила. Практикую с 2006 года, преподаю с 2010. Училась в Ришикеше, потом кундалини-йоге и парным практикам, проводила ретриты в Индии, Таиланде, Камбодже и на Тенерифе.</p>
+        <p>Когда ученики стали говорить, что у них болит спина, я стала искать, что делаю не так, и нашла практику кундалини парампара. Её я преподаю до сих пор: мы не гонимся за внешней правильностью асаны, а настраиваем тело, чтобы человек его почувствовал и перенёс это чувство в повседневную жизнь. Я продолжаю учиться и сегодня.</p>
+        <dl class="edu">
+          <div><dt>2011</dt><dd>Patanjali International Yoga Foundation: инструктор по хатха-йоге, Ришикеш, Индия</dd></div>
+          <div><dt>2013</dt><dd>STI1:HATHA: инструктор по STI-йоге, учитель Анна Шейн</dd></div>
+          <div><dt>2015</dt><dd>Sun Moon Partner and Community Yoga: первый в России сертификационный курс</dd></div>
+          <div><dt>2015</dt><dd>Центр «Йога 108»: йога для беременных</dd></div>
+          <div><dt>2018</dt><dd>Школа современной ароматерапии: ароматерапевтический массаж</dd></div>
+          <div><dt>2022</dt><dd>Интеллектуальная гирудопрактика</dd></div>
+        </dl>
+      </div>
+      <div class="stack">
+        <figure class="sq"><img src="img/foto_14.jpg" alt="Людмила Буторина в практике" loading="lazy"></figure>
+        <figure class="mentor">
+          <img src="img/foto_13.jpg" alt="Людмила Буторина рядом со своим наставником Рейнхардом Гамментхалером" loading="lazy">
+          <figcaption>С моим наставником Рейнхардом Гамментхалером</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Форматы -->
+  <section class="formats" id="formats">
+    <div class="wrap">
+      <p class="eyebrow">Форматы</p>
+      <h2>Выберите, как вам удобно</h2>
+      <div class="format-grid">
+        <div class="format">
+          <h3>Индивидуально</h3>
+          <p class="tag">Онлайн · Офлайн</p>
+          <p>Дома у вас, в студии или в Zoom. Программа под ваш запрос и ваше тело.</p>
+          <!-- Цены взяты с профиля на Профи.ру: уточнить у Людмилы -->
+          <p class="price">4 000 ₽ · 60 мин &nbsp;/&nbsp; 5 000 ₽ · 90 мин</p>
+          <a class="btn small format-cta" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться</a>
+        </div>
+        <div class="format">
+          <h3>В группе</h3>
+          <p class="tag">Онлайн · Офлайн</p>
+          <p>По средам в 8 утра онлайн, по субботам на Курской — офлайн.</p>
+          <a class="btn small format-cta" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться</a>
+        </div>
+        <div class="format">
+          <h3>Для компаний</h3>
+          <p class="tag">В офисе · Онлайн</p>
+          <p>Йога для компаний до/после работы или в обед.</p>
+          <a class="btn small format-cta" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться</a>
+        </div>
+        <div class="format">
+          <h3>Выездные семинары</h3>
+          <p class="tag">Несколько дней</p>
+          <p>Практика вне города: можно оставить суету за дверью и отдать время телу.</p>
+          <div class="format-foot">
+            <a class="mini" href="#retreat">Смотреть ретрит на Мальдивах →</a>
+            <a class="btn small format-cta" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться</a>
+          </div>
+        </div>
+      </div>
+      <p class="note">Можно прийти на разовое занятие или взять абонемент.</p>
+    </div>
+  </section>
+
+  <!-- Выездные: йога-ретрит на Мальдивах -->
+  <section class="retreat" id="retreat">
+    <div class="wrap">
+      <div class="retreat-card">
+        <video class="retreat-video" src="img/retreat-maldives-loop.mp4" autoplay muted loop playsinline preload="auto" aria-label="Видео: йога-ретрит на Мальдивах"></video>
+        <div class="retreat-grid">
+          <div class="retreat-main">
+            <p class="eyebrow">Выездные · Ретрит</p>
+            <h2>Йога-ретрит на Мальдивах</h2>
+            <p class="lead">Приглашаю на йога-ретрит на Мальдивах с 13 по 19 февраля: йога, дыхательные практики, океан и тишина — неделя, чтобы выдохнуть, расслабиться и наполниться свежей энергией.</p>
+            <div class="retreat-price">
+              <p class="cap">Стоимость при бронировании до 20 декабря</p>
+              <p class="line"><strong>1 500 €</strong> — 1 человек, двухместное размещение</p>
+              <p class="line"><strong>2 700 €</strong> — бонус при бронировании вдвоём (за двоих)</p>
+              <p class="line hint">После 20 декабря — повышение на 10%.</p>
+            </div>
+            <a class="btn" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Написать Людмиле</a>
+          </div>
+          <div class="retreat-side">
+            <div class="retreat-block">
+              <h3>Включено</h3>
+              <ul>
+                <li>Проживание</li>
+                <li>Трансфер на скоростной лодке туда и обратно</li>
+                <li>2 экскурсии</li>
+                <li>Ежедневные практики</li>
+              </ul>
+              <h3>Отдельно</h3>
+              <ul>
+                <li>Перелёт</li>
+                <li>Питание (~35 € — завтрак, обед, ужин)</li>
+              </ul>
+            </div>
+            <div class="retreat-block">
+              <h3>Как забронировать</h3>
+              <ol>
+                <li>Купить билеты на Мальдивы</li>
+                <li>Внести предоплату 10% = 15 000 ₽ до 20 декабря</li>
+                <li>Остаток можно оплатить по факту размещения (предоплата не возвращается)</li>
+                <li>Написать мне — я закреплю место за тобой</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="retreat-note"><strong>Наш отель камерный — доступных номеров ограниченное количество,</strong> так что не откладывай. Если хочешь — помогу с билетами и бронированием. Буду очень рада, если ты поедешь! <span class="sig">Людмила</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Для компаний -->
+  <section class="corp" id="corp">
+    <div class="wrap corp-grid">
+      <div>
+        <p class="eyebrow">Корпоративным клиентам</p>
+        <h2>Йога в вашем офисе</h2>
+        <p class="lead">Занятия для команды в офисе или онлайн, до работы или в обеденный перерыв. Формат и расписание подбираем под вашу команду.</p>
+        <a class="btn" href="#contact">Запросить условия</a>
+      </div>
+      <div>
+        <figure class="corp-photo"><img src="img/foto_03.jpg" alt="Йога в рабочей одежде за ноутбуком" loading="lazy"></figure>
+        <ul class="corp-list">
+        <li><strong>В офисе или онлайн.</strong> Zoom, Teams или в переговорной.</li>
+        <li><strong>До работы или в обед.</strong> Время выбирает команда.</li>
+        <li><strong>С любого уровня.</strong> Без подготовки и специальной формы.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Контакты и запись -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Контакты</p>
+        <h2>Запишитесь на пробное</h2>
+        <ul>
+          <li><span>Телефон</span><a href="tel:+79260102433">+7 926 010-24-33</a></li>
+          <li><span>Почта</span><a href="mailto:butorinayog@gmail.com">butorinayog@gmail.com</a></li>
+          <li><span>Telegram</span><a href="https://t.me/yoganepokoy" target="_blank" rel="noopener">@yoganepokoy</a></li>
+          <li><span>Город</span>Москва · онлайн по всему миру</li>
+        </ul>
+      </div>
+      <form id="form" novalidate>
+        <label>Как к вам обращаться
+          <input type="text" name="name" autocomplete="given-name" required>
+        </label>
+        <label>Телефон или Telegram
+          <input type="text" name="contact" autocomplete="tel" required>
+        </label>
+        <label>Что вас интересует
+          <select name="format">
+            <option>Индивидуальные занятия</option>
+            <option>Группа</option>
+            <option>Йога для компании</option>
+            <option>Выездной семинар</option>
+            <option>Пока не знаю, расскажите</option>
+          </select>
+        </label>
+        <a class="btn" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться на пробное</a>
+        <p class="hint">Я свяжусь с вами и мы выберем время.</p>
+        <div id="thanks" role="status">Это прототип: форма пока никуда не отправляет данные.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Людмила Буторина · Йога · Москва</span>
+    <a href="#top">Наверх</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('form').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('thanks').style.display = 'block';
+  });
+</script>
+</body>
+</html>
