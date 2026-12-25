@@ -95,10 +95,15 @@
   .tag{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-d);margin:0 0 16px}
   .format p{margin:0 0 10px;color:var(--ink-2);font-size:.98rem}
   .price{color:var(--ink)!important;font-weight:500}
-  .format .format-cta{margin-top:auto;align-self:flex-start}
+  .format .format-cta{margin-top:auto;align-self:flex-start;width:202px;text-align:center;box-sizing:border-box}
   .format .format-foot{margin-top:auto;display:flex;flex-direction:column;gap:14px}
   .format .mini{align-self:flex-start;font-size:.92rem;font-weight:500;color:var(--sage-d);text-decoration:none;border-bottom:1px solid var(--stone-d)}
   .format .mini:hover{border-bottom-color:var(--sage-d)}
+  .format .group-schedule{display:grid;gap:10px;margin:0 0 10px}
+  .format .group-line{margin:0;color:var(--ink-2);font-size:.98rem;line-height:1.55}
+  .format .group-line strong{color:var(--ink);font-weight:500}
+  .format .telemost{color:var(--sage-d);font-weight:500;text-decoration:none;border-bottom:1px solid var(--stone-d)}
+  .format .telemost:hover{border-bottom-color:var(--sage-d)}
   .note{margin-top:22px;color:var(--ink-2);font-size:.95rem}
 
   /* Для компаний */
@@ -116,7 +121,7 @@
   .contact li{padding:12px 0;border-bottom:1px solid var(--stone)}
   .contact li span{display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
   form{display:grid;gap:16px}
-  form .btn{justify-self:start;width:auto}
+  form .btn{justify-self:start;align-self:start}
   label{font-size:.88rem;color:var(--ink-2);display:grid;gap:6px}
   input,select{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--stone-d);border-radius:2px;padding:13px 14px}
   .hint{font-size:.85rem;color:var(--ink-2);margin:0}
@@ -299,7 +304,10 @@
         <div class="format">
           <h3>В группе</h3>
           <p class="tag">Онлайн · Офлайн</p>
-          <p>По средам в 8 утра онлайн, по субботам на Курской — офлайн.</p>
+          <div class="group-schedule">
+            <p class="group-line"><strong>Онлайн</strong> — по средам в 8 утра · <a class="telemost" href="https://telemost.yandex.ru/j/80031141478077" target="_blank" rel="noopener">Ссылка в Telemost →</a></p>
+            <p class="group-line"><strong>Офлайн</strong> — по субботам на Курской</p>
+          </div>
           <a class="btn small format-cta" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться</a>
         </div>
         <div class="format">
@@ -420,7 +428,7 @@
             <option>Пока не знаю, расскажите</option>
           </select>
         </label>
-        <a class="btn" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться на пробное</a>
+        <a class="btn small" href="https://t.me/Nepokoy_yoga" target="_blank" rel="noopener">Записаться на пробное</a>
         <p class="hint">Я свяжусь с вами и мы выберем время.</p>
         <div id="thanks" role="status">Это прототип: форма пока никуда не отправляет данные.</div>
       </form>
