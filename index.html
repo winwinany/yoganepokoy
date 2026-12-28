@@ -138,11 +138,14 @@
     .format-grid{grid-template-columns:1fr}
     .visual{order:-1}
     .stones{width:230px}
-    .stack{grid-template-columns:minmax(0,1fr);grid-template-rows:none;height:auto;width:100%;min-width:0}
-    .stack>figure{min-width:0}
-    .stack img{width:100%;max-width:100%;height:auto}
-    .stack .sq{aspect-ratio:1/1}
-    .stack .mentor{aspect-ratio:16/10}
+    .stack{display:block;width:100%;min-width:0;margin:0 0 8px}
+    .about .stack{display:block}
+    .about .stack > figure{display:block;width:100%;min-width:0;margin:0;height:auto}
+    .about .stack > figure + figure{margin-top:18px}
+    .about .stack > figure img{flex:0 0 auto;width:100%;max-width:100%;height:auto;min-height:auto;border-radius:2px}
+    .about .stack > figure.sq img{aspect-ratio:1/1;object-fit:cover}
+    .about .stack > figure.mentor img{aspect-ratio:16/10;object-fit:cover}
+    .about .stack > figure.mentor figcaption{display:block;flex:none;padding:12px 2px 0;margin:0}
   }
   @media (max-width:640px){
     .bar{flex-wrap:wrap;padding:12px 0;gap:10px}
