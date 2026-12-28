@@ -132,12 +132,15 @@
 
   @media (max-width:900px){
     section{padding:72px 0}
-    .hero-grid,.about-grid,.corp-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .hero-grid,.about-grid,.corp-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+    .about-grid>*,.corp-grid>*,.contact-grid>*{min-width:0}
     .principles{grid-template-columns:1fr 1fr}
     .format-grid{grid-template-columns:1fr}
     .visual{order:-1}
     .stones{width:230px}
-    .stack{grid-template-rows:none;height:auto}
+    .stack{grid-template-columns:minmax(0,1fr);grid-template-rows:none;height:auto;width:100%;min-width:0}
+    .stack>figure{min-width:0}
+    .stack img{width:100%;max-width:100%;height:auto}
     .stack .sq{aspect-ratio:1/1}
     .stack .mentor{aspect-ratio:16/10}
   }
